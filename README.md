@@ -1,7 +1,10 @@
 # Firewall-dan-Pembatasan-Bandwidth-pada-Router-MikroTik
 Nama : Dinda Putri Ramadhani
+
 Kelas : X-TJKT
+
 No absen : 08
+
 Mapel : Mikrotik
 
 MTCNA Willy Wijayanto
